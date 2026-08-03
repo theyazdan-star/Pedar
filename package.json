@@ -1,0 +1,10 @@
+{
+  "name": "telegram-qwen-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram group bot powered by Qwen (via Infron API), deployed as a Vercel serverless webhook",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
